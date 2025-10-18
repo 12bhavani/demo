@@ -162,6 +162,32 @@ input, select, textarea {
       flex-direction: row !important;
       gap: 15px !important;
     }
+    #contact > div:nth-child(3) {
+    flex-direction: column !important;
+    align-items: center !important;
+    padding: 10px !important;
+  }
+
+  #contact > div:nth-child(3) > div { 
+    flex: 100% !important;
+    max-width: 100% !important;
+    margin: 10px 0 !important;
+    padding: 10px !important;
+  }
+
+  /* Inputs, textarea, and button smaller */
+  #contact input, 
+  #contact textarea, 
+  #contact button {
+    font-size: 14px !important;
+    padding: 8px !important;
+  }
+
+  /* Social icons smaller */
+  #contact .icon {
+    font-size: 20px !important;
+    margin: 0 8px !important;
+  }
   }
   
   @media (max-width: 600px) {
@@ -232,7 +258,7 @@ input, select, textarea {
     max-width: 350px !important;
   }
   
-  /* Contact section */
+  Contact section
   .contact-container {
     flex-direction: column !important;
   }
